@@ -1,6 +1,6 @@
 {
   "version": "V367",
-  "generatedAt": "2026-12-27T10:26:32Z",
+  "generatedAt": "2026-12-28T11:43:20Z",
   "status": "success",
   "stats": {
     "recordsScanned": 344710,
@@ -19,8 +19,8 @@
     "syntheticTitles": 16289,
     "collapsedFranchiseTitles": 5,
     "unresolvedRussianTitles": 16317,
-    "catalogTitlesRepaired": 162,
-    "recordsRepaired": 486
+    "catalogTitlesRepaired": 163,
+    "recordsRepaired": 489
   },
   "verification": {
     "ok": true,
